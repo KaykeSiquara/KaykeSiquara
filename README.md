@@ -18,6 +18,8 @@ UI/UX designer and front-end developer, the hybrid often called a UX engineer or
 
 I do my best work on dense, data-heavy interfaces, such as financial tables, reconciliation, long forms and dashboards, and on what holds them up: design systems, strict TypeScript and WCAG 2.1 AA accessibility verified by script, not by eye.
 
+Lately I have been building products around language models: an agent that people supervise, a design system for streaming text and approvals, and a visual assistant for screen reader users. All three are below, with demos that run without an API key.
+
 I work in English and Portuguese: fluent in English after a year living and studying in New Zealand, and native in Portuguese.
 
 ## Instituto INATOS · 2024 – 2026
@@ -44,21 +46,21 @@ One report shaped the palette. A user could not tell an orange amount from a red
 
 ## Open source
 
-Five repositories, all MIT, with 564 tests between them.
+Five repositories, all MIT. The three products play back recorded model answers in their demos, so they open without an account or an API key.
 
 <table>
   <tr>
-    <td width="33%" valign="top"><a href="https://kayke-siquara-prumo.vercel.app"><img src="https://github.com/KaykeSiquara/prumo/raw/main/media/introduction.png" width="100%" alt="Prumo documentation site: introduction, principles and numbers"></a><br><b><a href="https://github.com/KaykeSiquara/prumo">Prumo</a></b><br><sub>Design system · 242 tests</sub></td>
-    <td width="33%" valign="top"><a href="https://kayke-siquara-ritmo.vercel.app"><img src="https://github.com/KaykeSiquara/ritmo/raw/main/media/today.png" width="100%" alt="Ritmo's Today view, with the quick add reading “Send report tomorrow 2pm #work p1” as tomorrow, 14:00, the Work project and high priority"></a><br><b><a href="https://github.com/KaykeSiquara/ritmo">Ritmo</a></b><br><sub>Productivity app · 171 tests</sub></td>
-    <td width="33%" valign="top"><a href="https://kayke-siquara-verba.vercel.app"><img src="https://github.com/KaykeSiquara/verba/raw/main/docs/overview.png" width="100%" alt="Verba's overview: indicators, paid and pending by month, spending by program and upcoming due dates"></a><br><b><a href="https://github.com/KaykeSiquara/verba">Verba</a></b><br><sub>Finance dashboard · 85 tests</sub></td>
+    <td width="33%" valign="top"><a href="https://s-buypilot.vercel.app/demo"><img src="assets/s-buypilot.png" width="100%" alt="The S-BuyPilot demo: the agent's seven-step plan, with the last step waiting for approval, next to a line-by-line comparison of three supplier quotes"></a><br><b><a href="https://github.com/KaykeSiquara/s-buypilot">S-BuyPilot</a></b><br><sub>Purchasing agent · 40 tests</sub></td>
+    <td width="33%" valign="top"><a href="https://s-system-two.vercel.app"><img src="assets/s-system.png" width="100%" alt="The ApprovalCard page in the S-System docs: an agent asks to send a counter-offer, with the old price struck through, the new one and Approve and Reject buttons"></a><br><b><a href="https://github.com/KaykeSiquara/s-system">S-System</a></b><br><sub>Design system for AI · 230 tests</sub></td>
+    <td width="33%" valign="top"><a href="https://lumos-lime.vercel.app"><img src="assets/lumos.png" width="100%" alt="Two Lumos screens on a phone: picking an example photo, and the reading of an electricity bill with a medium confidence indicator and its reason"></a><br><b><a href="https://github.com/KaykeSiquara/lumos">Lumos</a></b><br><sub>Visual assistant · 13 tests</sub></td>
   </tr>
 </table>
 
-**[Prumo](https://github.com/KaykeSiquara/prumo).** A design system measured before it is claimed. OKLCH tokens in the W3C Design Tokens format, generated into CSS, TypeScript and Tailwind CSS v4, and 33 accessible components on Radix UI, every control in all seven states. The build fails when any of the 39 documented pairs drops below WCAG 2.1, or when a color leaves the sRGB gamut. [Documentation](https://kayke-siquara-prumo.vercel.app).
+**[S-BuyPilot](https://github.com/KaykeSiquara/s-buypilot).** A purchasing agent for small businesses in Brazil. It reads supplier quotes pasted from email, WhatsApp or a PDF, extracts items, prices and terms with Claude, converts everything to the unit that was ordered, flags risks such as an invalid CNPJ, a missing item or an expired quote, and drafts the reply. The plan, each tool call and each decision are on screen, every value links back to the passage it came from, and nothing is sent until a person approves it. An eval set of 83 generated quotes with an answer key runs in CI. [Live demo](https://s-buypilot.vercel.app/demo).
 
-**[Ritmo](https://github.com/KaykeSiquara/ritmo).** A mobile-first productivity app built on Prumo, with its own identity through token overrides alone. Type “Send report tomorrow 2pm #work p1”, or the same in Portuguese, and its own parser reads the date, time, project, priority and recurrence. [Live demo](https://kayke-siquara-ritmo.vercel.app).
+**[S-System](https://github.com/KaykeSiquara/s-system).** A React design system for interfaces where a model writes, decides or acts. Next to eight base components it has six for AI: streaming text, confidence, citations, tool calls, agent plans and approvals, each checked against an eight-state contract from idle to cancelled. Streaming text reaches screen readers one sentence at a time, and a test counts the announcements. It ships an MCP server and a lint for coding agents, and a Figma plugin that runs contrast-gate on Figma Variables. [Documentation](https://s-system-two.vercel.app).
 
-**[Verba](https://github.com/KaykeSiquara/verba).** A finance operations dashboard for nonprofits: a dense table of 480 documents with filters kept in the URL, bulk approval and rejection with the reason kept in the history, CSV that opens cleanly in Excel, and a command palette. Zero axe violations. [Live demo](https://kayke-siquara-verba.vercel.app).
+**[Lumos](https://github.com/KaykeSiquara/lumos).** A visual assistant for people who are blind or have low vision. Pick a photo and it describes the scene, reads the text and answers follow-up questions, by text or by voice. It was designed for a screen reader first: focus moves to the next step, answers are announced by sentence, and each one ends with how sure the model is, shown as a word and filled marks rather than colour alone. The photo is never stored. [Live demo](https://lumos-lime.vercel.app).
 
 **[contrast-gate](https://github.com/KaykeSiquara/contrast-gate).** A dependency-free WCAG 2.1 contrast gate for design tokens that keeps readability, which is contrast, apart from distinguishability, which is distance in OKLab. 37 tests. The failing line below is real: it came from my own portfolio.
 
@@ -75,7 +77,7 @@ Five repositories, all MIT, with 564 tests between them.
 ## Stack
 
 <p align="center">
-  <img src="assets/stack.svg" width="100%" alt="Design: Figma, Figma Make, design tokens, OKLCH, WCAG 2.1 AA. Front end: React 18 and 19, TypeScript, Next.js, Vite 6, Tailwind CSS v4, Radix UI, TanStack Query, Motion, Recharts. Quality: Vitest, Testing Library, Playwright, axe. Delivery: GitHub Actions, Vercel, Docker, Git. Also Python, SQL and PowerShell. The palette of these images, measured on its card color: 14.47:1, 8.59:1, 9.46:1, 7.22:1 and 4.91:1.">
+  <img src="assets/stack.svg" width="100%" alt="Design: Figma, Figma Make, design tokens, OKLCH, WCAG 2.1 AA. Front end: React 18 and 19, TypeScript, Next.js, Vite 6, Tailwind CSS v4, Radix UI, TanStack Query, Motion, Recharts. AI: Claude API, Zod, MCP, evals, Web Speech API. Quality: Vitest, Testing Library, Playwright, axe. Delivery: GitHub Actions, Vercel, Docker, Git. Also Python, SQL and PowerShell. The palette of these images, measured on its card color: 14.47:1, 8.59:1, 9.46:1, 7.22:1 and 4.91:1.">
 </p>
 
 ## Decisions I keep making
