@@ -29,11 +29,11 @@
 <g class="c" style="animation-delay:.6s"><rect x="244.9" y="108.5" width="132.2" height="27" rx="13.5"/><text x="256.4" y="127" textLength="109.2" lengthAdjust="spacing">TanStack Query</text></g>
 <g class="c" style="animation-delay:.65s"><rect x="386.1" y="108.5" width="69.8" height="27" rx="13.5"/><text x="397.6" y="127" textLength="46.8" lengthAdjust="spacing">Motion</text></g>
 <g class="c" style="animation-delay:.7s"><rect x="464.9" y="108.5" width="85.4" height="27" rx="13.5"/><text x="476.4" y="127" textLength="62.4" lengthAdjust="spacing">Recharts</text></g>
-<g class="c" style="animation-delay:0.75s"><rect x="150.5" y="148.5" width="101" height="27" rx="13.5"/><text x="162" y="167" textLength="78" lengthAdjust="spacing">Claude API</text></g>
-<g class="c" style="animation-delay:0.80s"><rect x="260.3" y="148.5" width="46.4" height="27" rx="13.5"/><text x="271.8" y="167" textLength="23.4" lengthAdjust="spacing">Zod</text></g>
-<g class="c" style="animation-delay:0.85s"><rect x="315.5" y="148.5" width="46.4" height="27" rx="13.5"/><text x="327" y="167" textLength="23.4" lengthAdjust="spacing">MCP</text></g>
-<g class="c" style="animation-delay:0.90s"><rect x="370.7" y="148.5" width="62" height="27" rx="13.5"/><text x="382.2" y="167" textLength="39" lengthAdjust="spacing">evals</text></g>
-<g class="c" style="animation-delay:0.95s"><rect x="441.5" y="148.5" width="132.2" height="27" rx="13.5"/><text x="453" y="167" textLength="109.2" lengthAdjust="spacing">Web Speech API</text></g>
+<g class="c" style="animation-delay:0.75s"><rect x="150.5" y="148.5" width="140.0" height="27" rx="13.5"/><text x="162.0" y="167" textLength="117.0" lengthAdjust="spacing">Transformers.js</text></g>
+<g class="c" style="animation-delay:0.80s"><rect x="299.5" y="148.5" width="46.4" height="27" rx="13.5"/><text x="311.0" y="167" textLength="23.4" lengthAdjust="spacing">Zod</text></g>
+<g class="c" style="animation-delay:0.85s"><rect x="354.9" y="148.5" width="46.4" height="27" rx="13.5"/><text x="366.4" y="167" textLength="23.4" lengthAdjust="spacing">MCP</text></g>
+<g class="c" style="animation-delay:0.90s"><rect x="410.3" y="148.5" width="62.0" height="27" rx="13.5"/><text x="421.8" y="167" textLength="39.0" lengthAdjust="spacing">evals</text></g>
+<g class="c" style="animation-delay:0.95s"><rect x="481.3" y="148.5" width="132.2" height="27" rx="13.5"/><text x="492.8" y="167" textLength="109.2" lengthAdjust="spacing">Web Speech API</text></g>
 <g class="c" style="animation-delay:.75s"><rect x="150.5" y="188.5" width="69.8" height="27" rx="13.5"/><text x="162" y="207" textLength="46.8" lengthAdjust="spacing">Vitest</text></g>
 <g class="c" style="animation-delay:.8s"><rect x="229.3" y="188.5" width="140" height="27" rx="13.5"/><text x="240.8" y="207" textLength="117" lengthAdjust="spacing">Testing Library</text></g>
 <g class="c" style="animation-delay:.85s"><rect x="378.3" y="188.5" width="101" height="27" rx="13.5"/><text x="389.8" y="207" textLength="78" lengthAdjust="spacing">Playwright</text></g>
