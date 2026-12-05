@@ -18,7 +18,7 @@ UI/UX designer and front-end developer, the hybrid often called a UX engineer or
 
 I do my best work on dense, data-heavy interfaces, such as financial tables, reconciliation, long forms and dashboards, and on what holds them up: design systems, strict TypeScript and WCAG 2.1 AA accessibility verified by script, not by eye.
 
-Lately I have been building products around language models: an agent that people supervise, a design system for streaming text and approvals, and a visual assistant for screen reader users. All three are below, with demos that run without an API key.
+Lately I have been building products around language models: an agent that people supervise, a design system for streaming text and approvals, and a visual assistant for screen reader users. All three are below, with demos that run in the browser, without an API key.
 
 I work in English and Portuguese: fluent in English after a year living and studying in New Zealand, and native in Portuguese.
 
@@ -46,17 +46,17 @@ One report shaped the palette. A user could not tell an orange amount from a red
 
 ## Open source
 
-Five repositories, all MIT. The three products play back recorded model answers in their demos, so they open without an account or an API key.
+Five repositories, all MIT. BuyPilot and Lumos run their models in the browser, so the demos open without an account or an API key. Each one comes in English and Brazilian Portuguese, in light and dark themes, with a layout of its own for the phone and for the desktop.
 
 <table>
   <tr>
-    <td width="33%" valign="top"><a href="https://s-buypilot.vercel.app/demo"><img src="assets/s-buypilot.png" width="100%" alt="The S-BuyPilot demo: the agent's seven-step plan, with the last step waiting for approval, next to a line-by-line comparison of three supplier quotes"></a><br><b><a href="https://github.com/KaykeSiquara/s-buypilot">S-BuyPilot</a></b><br><sub>Purchasing agent · 50 tests</sub></td>
-    <td width="33%" valign="top"><a href="https://s-system-two.vercel.app"><img src="assets/s-system.png" width="100%" alt="The ApprovalCard page in the S-System docs: an agent asks to send a counter-offer, with the old price struck through, the new one and Approve and Reject buttons"></a><br><b><a href="https://github.com/KaykeSiquara/s-system">S-System</a></b><br><sub>Design system for AI · 231 tests</sub></td>
-    <td width="33%" valign="top"><a href="https://lumos-lime.vercel.app"><img src="assets/lumos.png" width="100%" alt="Two Lumos screens on a phone: picking an example photo, and the reading of an electricity bill with a medium confidence indicator and its reason"></a><br><b><a href="https://github.com/KaykeSiquara/lumos">Lumos</a></b><br><sub>Visual assistant · 28 tests</sub></td>
+    <td width="33%" valign="top"><a href="https://s-buypilot.vercel.app/demo"><img src="assets/s-buypilot.png" width="100%" alt="The BuyPilot home page: a purchasing agent for small businesses, next to the demo's result: split the purchase between two suppliers for R$ 7,000.80, with an invalid CNPJ flagged and a message waiting for approval"></a><br><b><a href="https://github.com/KaykeSiquara/buypilot">BuyPilot</a></b><br><sub>Purchasing agent · 55 tests</sub></td>
+    <td width="33%" valign="top"><a href="https://s-system-two.vercel.app"><img src="assets/s-system.png" width="100%" alt="The ApprovalCard page in the S-System docs: an agent asks to send a counter-offer, with the old price struck through, the new one and Approve and Reject buttons"></a><br><b><a href="https://github.com/KaykeSiquara/s-system">S-System</a></b><br><sub>Design system for AI · 233 tests</sub></td>
+    <td width="33%" valign="top"><a href="https://lumos-lime.vercel.app"><img src="assets/lumos.png" width="100%" alt="Lumos on a desktop: an electricity bill chosen from the example photos and its reading, marked Fairly sure, with the reason"></a><br><b><a href="https://github.com/KaykeSiquara/lumos">Lumos</a></b><br><sub>Visual assistant · 33 tests</sub></td>
   </tr>
 </table>
 
-**[S-BuyPilot](https://github.com/KaykeSiquara/s-buypilot).** A purchasing agent for small businesses in Brazil. It reads supplier quotes pasted from email, WhatsApp or a PDF, extracts items, prices and terms with a small model that runs in the browser, checked line by line against the quote, converts everything to the unit that was ordered, flags risks such as an invalid CNPJ, a missing item or an expired quote, and drafts the reply. The plan, each tool call and each decision are on screen, every value links back to the passage it came from, and nothing is sent until a person approves it. An eval set of 83 generated quotes with an answer key runs in CI. [Live demo](https://s-buypilot.vercel.app/demo).
+**[BuyPilot](https://github.com/KaykeSiquara/buypilot).** A purchasing agent for small businesses in Brazil. It reads supplier quotes pasted from email, WhatsApp or a PDF, extracts items, prices and terms with a small model that runs in the browser, checked line by line against the quote, converts everything to the unit that was ordered, flags risks such as an invalid CNPJ, a missing item or an expired quote, and drafts the reply. The plan, each tool call and each decision are on screen, every value links back to the passage it came from, and nothing is sent until a person approves it. An eval set of 83 generated quotes with an answer key runs in CI. [Live demo](https://s-buypilot.vercel.app/demo).
 
 **[S-System](https://github.com/KaykeSiquara/s-system).** A React design system for interfaces where a model writes, decides or acts. Next to eight base components it has six for AI: streaming text, confidence, citations, tool calls, agent plans and approvals, each checked against an eight-state contract from idle to cancelled. Streaming text reaches screen readers one sentence at a time, and a test counts the announcements. It ships an MCP server and a lint for coding agents, and a Figma plugin that runs contrast-gate on Figma Variables. [Documentation](https://s-system-two.vercel.app).
 
