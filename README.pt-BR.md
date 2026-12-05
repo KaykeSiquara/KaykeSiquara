@@ -51,7 +51,7 @@ Cinco repositórios, todos MIT. Nas demonstrações, os três produtos tocam res
 <table>
   <tr>
     <td width="33%" valign="top"><a href="https://s-buypilot.vercel.app/demo"><img src="assets/s-buypilot.png" width="100%" alt="A demonstração do S-BuyPilot: o plano do agente em sete etapas, a última aguardando aprovação, ao lado do comparativo item a item de três orçamentos"></a><br><b><a href="https://github.com/KaykeSiquara/s-buypilot">S-BuyPilot</a></b><br><sub>Agente de compras · 50 testes</sub></td>
-    <td width="33%" valign="top"><a href="https://s-system-two.vercel.app"><img src="assets/s-system.pt-BR.png" width="100%" alt="A página do ApprovalCard na documentação do S-System: um agente pede para enviar uma contraproposta, com o preço antigo riscado, o novo e os botões Aprovar e Recusar"></a><br><b><a href="https://github.com/KaykeSiquara/s-system">S-System</a></b><br><sub>Design system para IA · 230 testes</sub></td>
+    <td width="33%" valign="top"><a href="https://s-system-two.vercel.app"><img src="assets/s-system.pt-BR.png" width="100%" alt="A página do ApprovalCard na documentação do S-System: um agente pede para enviar uma contraproposta, com o preço antigo riscado, o novo e os botões Aprovar e Recusar"></a><br><b><a href="https://github.com/KaykeSiquara/s-system">S-System</a></b><br><sub>Design system para IA · 231 testes</sub></td>
     <td width="33%" valign="top"><a href="https://lumos-lime.vercel.app"><img src="assets/lumos.png" width="100%" alt="Duas telas do Lumos no celular: a escolha de uma foto de exemplo e a leitura de uma conta de luz, com o indicador de certeza média e o motivo"></a><br><b><a href="https://github.com/KaykeSiquara/lumos">Lumos</a></b><br><sub>Assistente visual · 28 testes</sub></td>
   </tr>
 </table>

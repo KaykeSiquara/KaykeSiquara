@@ -51,7 +51,7 @@ Five repositories, all MIT. The three products play back recorded model answers 
 <table>
   <tr>
     <td width="33%" valign="top"><a href="https://s-buypilot.vercel.app/demo"><img src="assets/s-buypilot.png" width="100%" alt="The S-BuyPilot demo: the agent's seven-step plan, with the last step waiting for approval, next to a line-by-line comparison of three supplier quotes"></a><br><b><a href="https://github.com/KaykeSiquara/s-buypilot">S-BuyPilot</a></b><br><sub>Purchasing agent · 50 tests</sub></td>
-    <td width="33%" valign="top"><a href="https://s-system-two.vercel.app"><img src="assets/s-system.png" width="100%" alt="The ApprovalCard page in the S-System docs: an agent asks to send a counter-offer, with the old price struck through, the new one and Approve and Reject buttons"></a><br><b><a href="https://github.com/KaykeSiquara/s-system">S-System</a></b><br><sub>Design system for AI · 230 tests</sub></td>
+    <td width="33%" valign="top"><a href="https://s-system-two.vercel.app"><img src="assets/s-system.png" width="100%" alt="The ApprovalCard page in the S-System docs: an agent asks to send a counter-offer, with the old price struck through, the new one and Approve and Reject buttons"></a><br><b><a href="https://github.com/KaykeSiquara/s-system">S-System</a></b><br><sub>Design system for AI · 231 tests</sub></td>
     <td width="33%" valign="top"><a href="https://lumos-lime.vercel.app"><img src="assets/lumos.png" width="100%" alt="Two Lumos screens on a phone: picking an example photo, and the reading of an electricity bill with a medium confidence indicator and its reason"></a><br><b><a href="https://github.com/KaykeSiquara/lumos">Lumos</a></b><br><sub>Visual assistant · 28 tests</sub></td>
   </tr>
 </table>
